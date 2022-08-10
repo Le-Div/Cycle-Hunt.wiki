@@ -1,7 +1,7 @@
 # HTML documents
 
 * Login page
- * Headline with page title
+ ** Headline with page title
  * HTML-Document with two buttons. One for team predator and one for team prey
  * List with stats about the last played games
 
