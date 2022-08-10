@@ -25,7 +25,7 @@
 * Computing the height profile for a given route (David)
   * Establish a between the incline and velocity 
   * Add a button to start and stop driving
-* Visualize the driven path of both teams 
+* Visualize the driven path of both teams (David)
 * Plot the on line win metric next to the map
 
 
