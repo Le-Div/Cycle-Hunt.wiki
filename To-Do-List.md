@@ -1,11 +1,11 @@
 # HTML documents
 
-* Login page
+* Login page (Tobi)
   * Headline with page title
   * HTML-Document with two buttons. One for team predator and one for team prey
   * List with stats about the last played games
 
-* End page 
+* End page (Tobi)
   * Shows who won and the stats of the game
   * Return to login page button
 
@@ -20,9 +20,9 @@
 
 # Client
 
-* Render camping spots on the map
-* Day-circle around the bicycle 
-* Computing the height profile for a given route 
+* Render camping spots on the map (Tobi)
+* Day-circle around the bicycle  (David)
+* Computing the height profile for a given route (David)
   * Establish a between the incline and velocity 
   * Add a button to start and stop driving
 * Visualize the driven path of both teams 
