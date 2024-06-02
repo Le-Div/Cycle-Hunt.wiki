@@ -9,7 +9,7 @@ On one of my many cross country cycling trips I got inspired by the idea of a mo
 # Structure of the Simulation 
 The most important elements of the simulation involve information about available streets and bicycle path, possible routes, the terrain hight and available camping spots. All this necessary information is provided by the google maps api. The application code only processes the information according to the game rules. It also manipulates the position of each team according to the time steps of the simulation, because no real gps-Data can be used. 
 
-# Implemented user functionality 
+# Implemented functionality 
 
 So far only the client and no server is implemented. The functionalities on the client side can be used by opening the player1.html in a browser window, while the other files of this repository are present in the same folder. A view similar to the one presented in the picture below should be visible. 
 
