@@ -22,6 +22,13 @@ The user can place the red marker on the map with a left mouse click at the desi
 After a Bicycle and waypoint position is set, the "Drive!" option can be activated by clicking in the empty square next to it. Is the box activated, the bicycle starts moving towards the red marker across the red line. It is moving with the velocity displayed in the control center. In a moving state, the bicycle and marker can still be updated without stopping the movement of the bicycle. 
 
 
+# Future functionality 
+
+In upcoming updates a server is needed, that can serve the player.html file and handle the game logic via a web socket. The game logic must be implemented as well which means that the server or a game master must be able to place a destination for team A and start the game. The server must also be able to recognize when Team A has reached its destination or team B has caught team A. 
+
+To make the simulation more realistic to a cross country bicycle trip, a day and night cycle can also be implemented. This includes adding camping spots where the teams must arrive at the end of a day. 
+
+Implementing a more appropriate velocity range would also benefit the realism of the simulation. In a more advanced version the velocity can also be influenced by the incline of the terrain, since this would influence the game dramatically. 
 
 
 
