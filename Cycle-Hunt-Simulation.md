@@ -11,6 +11,8 @@ The most important elements of the simulation involve information about availabl
 
 # Implemented user functionality 
 
+![Bildschirmfoto 2024-06-02 um 19 14 28](https://github.com/Le-Div/Cycle-Hunt/assets/27776218/de3d1c8f-25ed-47a6-addd-919c64ff5fa0)
+
 
 
 
