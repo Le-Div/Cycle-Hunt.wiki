@@ -11,7 +11,18 @@ The most important elements of the simulation involve information about availabl
 
 # Implemented user functionality 
 
+So far only the client and no server is implemented. The functionalities on the client side can be used by opening the player1.html in a browser window, while the other files of this repository are present in the same folder. A view similar to the one presented in the picture below should be visible. 
+
 ![Bildschirmfoto 2024-06-02 um 19 14 28](https://github.com/Le-Div/Cycle-Hunt/assets/27776218/de3d1c8f-25ed-47a6-addd-919c64ff5fa0)
+
+The main part of this UI is the map presented by the google maps API. The map contains a bicycle, a red line and a red marker as the three main elements. The bicycle represents a team and the red marker represents the current waypoint to which the team is currently driving. It does so by following the red line, which is computed by google. 
+
+The user can place the red marker on the map with a left mouse click at the desired position. The route between the marker and bicycle is automatically computed and displayed. After activating the "Move Bicycle" option in the control center, the user can place the bicycle with a left mouse click as well. The route is automatically updated again in such a case. 
+
+After a Bicycle and waypoint position is set, the "Drive!" option can be activated by clicking in the empty square next to it. Is the box activated, the bicycle starts moving towards the red marker across the red line. It is moving with the velocity displayed in the control center. In a moving state, the bicycle and marker can still be updated without stopping the movement of the bicycle. 
+
+
+
 
 
 
